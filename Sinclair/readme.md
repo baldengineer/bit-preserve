@@ -3,4 +3,4 @@
 
 # System Wish Lists
 	* ZX 80
-	* Spectrum ZX
+	* ZX Spectrum 48K (being worked on by @DaMayoz)
